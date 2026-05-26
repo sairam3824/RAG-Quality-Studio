@@ -242,4 +242,4 @@ These are ignored by `.gitignore` and can be deleted to reset local history.
 
 ## License
 
-This project is released under the [MIT License](./LICENSE).
+This project is released under the [MIT License](./LICENSE). Refer to the setup guide above for quickstart instructions.
